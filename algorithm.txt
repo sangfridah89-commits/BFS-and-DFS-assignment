@@ -1,0 +1,31 @@
+ALGORITHM: BREADTH FIRST SEARCH (BFS)
+
+START
+1. Create an empty Queue.
+2. Create an empty Visited list.
+3. Insert the starting node into the Queue.
+4. Mark the starting node as Visited.
+5. WHILE the Queue is not empty DO
+      a. Remove the first node from the Queue.
+      b. Display the removed node.
+      c. FOR each neighbour of the removed node DO
+            IF the neighbour has not been visited THEN
+                i. Mark the neighbour as Visited.
+                ii. Insert the neighbour into the Queue.
+            END IF
+         END FOR
+   END WHILE
+STOP
+
+ALGORITHM: DEPTH FIRST SEARCH (DFS)
+START
+DFS(Graph, Node)
+1. Mark the current Node as Visited.
+2. Display the current Node.
+3. FOR each neighbour of the current Node DO
+
+      IF the neighbour has not been visited THEN
+          Call DFS(Graph, neighbour).
+      END IF
+   END FOR
+STOP
